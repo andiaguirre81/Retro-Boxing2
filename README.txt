@@ -1,0 +1,1 @@
+Alle Dateien und den Ordner images in das GitHub-Repository hochladen. Vorhandene Dateien ersetzen. Die Ordnerstruktur beibehalten.
